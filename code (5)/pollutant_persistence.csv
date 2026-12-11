@@ -1,0 +1,74 @@
+PollutantCode,persistence,note
+AS AND COMPOUNDS,persistent,"metal(loid): conservative, does not degrade"
+CD AND COMPOUNDS,persistent,heavy metal: conservative
+CR AND COMPOUNDS,persistent,heavy metal: conservative
+CU AND COMPOUNDS,persistent,heavy metal: conservative
+HG AND COMPOUNDS,persistent,"heavy metal: conservative, bioaccumulates"
+NI AND COMPOUNDS,persistent,heavy metal: conservative
+PB AND COMPOUNDS,persistent,heavy metal: conservative
+ZN AND COMPOUNDS,persistent,heavy metal: conservative
+CHLORIDES,persistent,conservative ion: no decay or uptake
+FLUORIDES,persistent,conservative ion
+ASBESTOS,persistent,inert mineral fibre
+ORGANOTIN - COMPOUNDS,persistent,persistent organometallic
+TRIBUTYLTIN AND COMPOUNDS,persistent,persistent organometallic
+TRIPHENYLTIN AND COMPOUNDS,persistent,persistent organometallic
+POLYCHLORINATED BIPHENYLS (PCBS),persistent,POP (Stockholm Convention)
+PCDD+PCDF (DIOXINS+FURANS),persistent,POP
+HEXACHLOROBENZENE (HCB),persistent,POP
+HEXACHLOROBUTADIENE (HCBD),persistent,POP
+PENTACHLOROPHENOL (PCP),persistent,POP
+PENTACHLOROBENZENE,persistent,POP
+ALDRIN,persistent,organochlorine pesticide (POP)
+DIELDRIN,persistent,organochlorine pesticide (POP)
+ENDRIN,persistent,organochlorine pesticide (POP)
+ISODRIN,persistent,organochlorine pesticide
+DDT,persistent,organochlorine pesticide (POP)
+LINDANE,persistent,organochlorine pesticide (POP)
+HEXACHLOROCYCLOHEXANE(HCH),persistent,organochlorine pesticide (POP)
+ENDOSULPHAN,persistent,organochlorine pesticide (POP)
+CLORDANE,persistent,organochlorine pesticide (POP)
+HEPTACHLOR,persistent,organochlorine pesticide (POP)
+MIREX,persistent,organochlorine pesticide (POP)
+TOXAPHENE,persistent,organochlorine pesticide (POP)
+CHLORDECONE,persistent,organochlorine pesticide (POP)
+BROMINATED DIPHENYLETHER,persistent,brominated flame retardant (POP)
+HEXABROMOBIPHENYL,persistent,brominated flame retardant (POP)
+CHLORO-ALKANES (C10-13),persistent,short-chain chlorinated paraffins (POP)
+TOTAL ORGANIC CARBON (TOC),degradable,organic load: biodegrades (oxygen demand)
+TOTAL - NITROGEN,degradable,nutrient: taken up / denitrified downstream
+PHENOLS,degradable,readily biodegradable
+BENZENE,degradable,volatile (BTEX)
+TOLUENE,degradable,volatile (BTEX)
+ETHYLBENZENE,degradable,volatile (BTEX)
+XYLENES,degradable,volatile (BTEX)
+BTEX,degradable,volatile
+DICHLOROMETHANE (DCM),degradable,volatile chlorinated solvent
+TRICHLOROMETHANE,degradable,volatile chlorinated solvent
+TETRACHLOROMETHANE (TCM),degradable,volatile chlorinated solvent
+TETRACHLOROETHYLENE (PER),degradable,volatile chlorinated solvent
+TRICHLOROETHYLENE (TRI),degradable,volatile chlorinated solvent
+"DICHLOROETHANE-1,2 (DCE)",degradable,volatile chlorinated solvent
+VINYL CHLORIDE,degradable,volatile
+ETHYLENE OXIDE,degradable,"volatile, hydrolyses"
+NAPHTHALENE,degradable,"volatile, biodegradable"
+CYANIDES,degradable,volatilises / degrades
+NP/NPES,degradable,biodegrades (moderately)
+OCTYLPHENOLS AND OCTYLPHENOL ETHOXYLATES,degradable,biodegrades (moderately)
+TOTAL - PHOSPHORUS,ambiguous,nutrient but largely conservative (binds to sediment)
+POLYCYCLIC AROMATIC HYDROCARBONS,ambiguous,"sediment-bound, slow degradation"
+PAHs in EPER,ambiguous,as PAHs
+ANTHRACENE,ambiguous,PAH
+FLUORANTHENE,ambiguous,PAH
+"BENZO(G,H,I)PERYLENE",ambiguous,PAH
+HALOGENATED ORGANIC COMPOUNDS,ambiguous,AOX: mixture of persistent and degradable compounds
+DEHP,ambiguous,phthalate: degrades but sorbs to sediment
+DIURON,ambiguous,modern herbicide: moderately persistent
+ISOPROTURON,ambiguous,modern herbicide
+SIMAZINE,ambiguous,triazine herbicide: moderately persistent
+ATRAZINE,ambiguous,triazine herbicide: moderately persistent
+ALACHLOR,ambiguous,herbicide
+CHLORFENVINPHOS,ambiguous,organophosphate insecticide
+CHLORPYRIFOS,ambiguous,organophosphate insecticide
+TRIFLURALIN,ambiguous,herbicide: sorbs to sediment
+TRICHLOROBENZENES (TCB),ambiguous,"semi-volatile, moderately persistent"
